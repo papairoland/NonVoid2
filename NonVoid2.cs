@@ -1,4 +1,4 @@
-﻿public class NonVoid2
+public class NonVoid2
 {
     /// <summary>
     /// Returns the square of num.
@@ -32,11 +32,16 @@
     ///// <param name="num1">First number in minimum comparison</param>
     ///// <param name="num2">Second number in minimum comparison</param>
     ///// <returns>The smaller value</returns>
-    //public int Smaller(int num1, int num2)
-    //{
-    //    // TODO : Implement minimum comparison
-    //    throw new NotImplementedException();
-    //}
+    public int Smaller(int num1, int num2)
+    {
+        // TODO : Implement minimum comparison
+        if (num1>num2){
+            return num2;
+        }
+        else{
+            return num1;
+        }
+    }
 
 
     ///// <summary>
@@ -85,11 +90,22 @@
     ///// </summary>
     ///// <param name="month">The numerical month of the year</param>
     ///// <returns>A string response</returns>
-    //public string Season(int month)
-    //{
-    //    // TODO : Return season based on month value
-    //    throw new NotImplementedException();
-    //}
+    public string Season(int month)
+    {
+        // TODO : Return season based on month value
+        if (month >= 1 && month <=3){
+            return "winter";
+        }
+        else if(month >= 4 && month <=6){
+            return "spring";
+        }
+        else if(month >= 7 && month <=9){
+            return "summer";
+        }
+        else if(month >= 10 && month <=12){
+            return "fall";
+        }
+    }
 
 
     ///// <summary>
@@ -99,11 +115,16 @@
     ///// </summary>
     ///// <param name="num">Number used in comparison</param>
     ///// <returns>The string "even" or the string "odd"</returns>
-    //public string EvenOdd(int num)
-    //{
-    //    // TODO : Determine if number is even or odd
-    //    throw new NotImplementedException();
-    //}
+    public string EvenOdd(int num)
+    {
+        // TODO : Determine if number is even or odd
+        if(i%2==0){
+            return "even";
+        }
+        else{
+            return "odd";
+        }
+    }
 
 
     public static void Main(string[] args)
@@ -134,20 +155,20 @@
 
         
 
-//        Console.WriteLine();
-//        Console.WriteLine("Test smaller method");
-//        Console.WriteLine("====================");
-//        Console.WriteLine("Which is smaller 10 or 35? " + app.Smaller(10, 35));
-//        Console.WriteLine("Which is smaller 100 or 50? " + app.Smaller(100, 50));
+        Console.WriteLine();
+        Console.WriteLine("Test smaller method");
+        Console.WriteLine("====================");
+        Console.WriteLine("Which is smaller 10 or 35? " + app.Smaller(10, 35));
+        Console.WriteLine("Which is smaller 100 or 50? " + app.Smaller(100, 50));
 
 
 
 
-//        Console.WriteLine();
-//        Console.WriteLine("Test season method");
-//        Console.WriteLine("===================");
-//        Console.WriteLine("The month of March is in the " + app.Season(3));
-//        Console.WriteLine("The month of July is in the " + app.Season(7));
+        Console.WriteLine();
+        Console.WriteLine("Test season method");
+        Console.WriteLine("===================");
+        Console.WriteLine("The month of March is in the " + app.Season(3));
+         Console.WriteLine("The month of July is in the " + app.Season(7));
 
 
 //        Console.WriteLine();
@@ -168,7 +189,8 @@
 /////// </summary>
 /////// <param name="num">The number to be squared</param>
 /////// <returns>The square of num</returns>
-////public int Square(int num)
-////{
-////    // TODO : Implement method
-////}
+// public int Square(int num)
+// {
+//     // TODO : Implement method
+//     return num*num;
+// }
